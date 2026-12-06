@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import credits from '../data/credits.json';
+import { company } from '../data/site';
+
+const names: Record<string, string> = {
+	'blueprint-ontario': 'Electrical layout blueprint (Packages)',
+	'cc0-model': 'Contemporary architectural scale model (Services)',
+	'cc0-asbuilt': 'Floor plan drawings with drafting ruler (Packages)',
+	'cc0-condo': 'Sunlit urban apartment living room (Packages)',
+	'cc0-loft': 'Exposed brick and plaster loft interior (Interiors)',
+};
+---
+
+<Layout
+	title={`Image credits · ${company.name}`}
+	description={`Mockup notes and public-domain image attributions for the ${company.name} demonstration website.`}
+>
+	<section class="section credits" aria-labelledby="credits-title">
+		<div class="wrap">
+			<p class="label mono"><span>C</span> Credits</p>
+			<h1 class="h2" id="credits-title">Image credits and mockup notes.</h1>
+			<p class="credits__lead">
+				{company.name} is a fictional Western architectural design studio created for demonstration purposes. All names,
+				addresses, contact details, quotes, and prices on this site are placeholder mockup data. Portfolio exteriors,
+				interiors, 3D renderings, and street scenes are custom mockup visuals, alongside the public-domain photographs
+				listed below.
+			</p>
+			<ul class="credits__list">
+				{
+					credits.map((c) => (
+						<li>
+							<span class="credits__what">{names[c.id]}</span>
+							<span>
+								<a class="u-link" href={c.page} target="_blank" rel="noopener noreferrer">
+									{c.by}
+								</a>
+								,{' '}
+								<a class="u-link" href={c.licenceUrl} target="_blank" rel="noopener noreferrer">
+									{c.licence}
+								</a>
+							</span>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+</Layout>

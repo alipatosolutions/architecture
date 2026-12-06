@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <rect width="256" height="256" rx="28" fill="#edece7" />
+  <rect x="26" y="26" width="204" height="204" rx="18" stroke="#151a12" stroke-opacity="0.45" stroke-width="6" stroke-dasharray="14 10" />
+  <text x="128" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="600" letter-spacing="3" fill="#151a12">YOUR</text>
+  <text x="128" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="600" letter-spacing="3" fill="#151a12">LOGO</text>
+</svg>

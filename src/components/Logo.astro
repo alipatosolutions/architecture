@@ -1,0 +1,21 @@
+---
+/* Architectural placeholder badge for the studio logo. Swap for your own mark or SVG. */
+interface Props {
+	full?: boolean;
+	class?: string;
+}
+const { full = false, class: className } = Astro.props;
+---
+
+{
+	full ? (
+		<span class:list={['logo-lockup', className]} aria-hidden="true">
+			<span class="logo logo--full">Your Logo</span>
+			<span class="logo-lockup__sub mono">/Architectural design studio</span>
+		</span>
+	) : (
+		<span class:list={['logo', 'logo--mark', className]} aria-hidden="true">
+			Your Logo
+		</span>
+	)
+}
