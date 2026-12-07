@@ -24,9 +24,9 @@ import testimonialCondo from '../assets/images/testimonial-condo.jpg';
  */
 
 export const company = {
-	name: 'Alder Architectural Studio',
-	short: 'ALDER.',
-	email: 'hello@alderstudio.example',
+	name: 'Your Business Name',
+	short: 'YOUR BUSINESS NAME',
+	email: 'hello@yourbusinessname.example',
 	phone: '(503) 555-0148',
 	description:
 		'Architectural design studio. Custom house plans, apartment interiors, and as-built drawings, stamped and coordinated for city plan check. Packages from $2,200.',
@@ -297,7 +297,7 @@ export const interiorSheets = [
 export const testimonials = [
 	{
 		quote:
-			'Our first set of drawings came back from city plan check twice. Alder’s permit set cleared review on the first pass, and our contractor framed it without weekly RFIs.',
+			'Our first set of drawings came back from city plan check twice. Your Business Name’s permit set cleared review on the first pass, and our contractor framed it without weekly RFIs.',
 		name: 'Daniel K.',
 		role: 'Homeowner',
 	},
