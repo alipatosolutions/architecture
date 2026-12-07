@@ -7,14 +7,14 @@ import { works } from '../data/site';
 const byId = Object.fromEntries(works.map((w) => [w.id, w]));
 const rows = [
 	[
-		{ w: byId['west-hills'], span: 's6' },
-		{ w: byId['pearl-loft'], span: 's3' },
-		{ w: byId['laurelhurst-kitchen'], span: 's3' },
+		{ w: byId['cedar-residence'], span: 's6' },
+		{ w: byId['corner-loft'], span: 's3' },
+		{ w: byId['kitchen-remodel'], span: 's3' },
 	],
 	[
-		{ w: byId['seattle-office'], span: 's3' },
-		{ w: byId['eastside-studio'], span: 's3' },
-		{ w: byId['bend-courtyard'], span: 's6' },
+		{ w: byId['agency-suite'], span: 's3' },
+		{ w: byId['timber-studio'], span: 's3' },
+		{ w: byId['pool-house'], span: 's6' },
 	],
 ];
 const img = {
@@ -37,7 +37,7 @@ const img = {
 									<span>F</span> Finished work
 								</p>
 								<h2 class="h2" id="work-title">
-									Finished homes, lofts and studios <em>across the Pacific Northwest.</em>
+									Finished homes, lofts and studios <em>drawn to be built.</em>
 								</h2>
 							</div>
 							<div class="sec-head__lead work__lead">
@@ -60,7 +60,7 @@ const img = {
 										<span class="work__scope">{w.scope}</span>
 									</span>
 									<span class="work__meta mono">
-										{w.kind} · {w.place} · {w.year}
+										{w.kind} · {w.year}
 									</span>
 								</span>
 								<span class="frame frame--photo work__frame">

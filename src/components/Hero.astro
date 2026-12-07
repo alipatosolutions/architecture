@@ -4,7 +4,7 @@ import Icon from './Icon.astro';
 import { images, primary } from '../data/site';
 
 // The h1, split into words so each one rises out of its own mask on load.
-const words = 'Architectural design studio in Portland'.split(' ');
+const words = 'Architectural design studio'.split(' ');
 ---
 
 <section class="hero ground-deep" id="top" aria-labelledby="hero-title" data-enter data-hero>
@@ -47,13 +47,13 @@ const words = 'Architectural design studio in Portland'.split(' ');
 			<div class="frame frame--photo hero__frame crop">
 				<Image
 					src={images.houseExterior}
-					alt="Contemporary Pacific Northwest two-storey custom house in horizontal western red cedar, board-formed concrete and black steel glazing nestled among Douglas fir trees"
+					alt="Contemporary two-storey custom house in horizontal red cedar, board-formed concrete and black steel glazing nestled among evergreen trees"
 					widths={[640, 960, 1280]}
 					sizes="(max-width: 1023px) 100vw, 44vw"
 					loading="eager"
 					fetchpriority="high"
 					data-source="mockup"
-					data-subject="Pacific Northwest house design"
+					data-subject="custom house design"
 				/>
 			</div>
 			<div class="hero__float" data-step style="--i:4">

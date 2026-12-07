@@ -25,12 +25,6 @@ const endpoint = import.meta.env.PUBLIC_CONTACT_ENDPOINT ?? '';
 					<dt class="mono">Phone</dt>
 					<dd>{company.phone}</dd>
 				</div>
-				<div>
-					<dt class="mono">Studio</dt>
-					<dd>
-						{company.street}, {company.area}
-					</dd>
-				</div>
 			</dl>
 		</div>
 
@@ -38,11 +32,11 @@ const endpoint = import.meta.env.PUBLIC_CONTACT_ENDPOINT ?? '';
 				<div class="frame frame--photo quote__frame">
 					<Image
 						src={images.portlandDistrict}
-						alt="Quiet tree-lined street in Portland's Pearl District with restored red-brick warehouses and modern glass-and-timber buildings"
+						alt="Quiet tree-lined street with restored red-brick warehouses and modern glass-and-timber buildings"
 						widths={[640, 960, 1280]}
 						sizes="(max-width: 639px) 150vw, (max-width: 1023px) 100vw, 50vw"
 						data-source="mockup"
-						data-subject="Pearl District, Portland"
+						data-subject="urban architectural street scene"
 					/>
 				</div>
 		<form class="form" novalidate data-contact-form data-endpoint={endpoint} data-email={company.email}>

@@ -19,7 +19,7 @@ import interiorLobby from '../assets/images/interior-lobby.jpg';
 import testimonialCondo from '../assets/images/testimonial-condo.jpg';
 
 /*
- * Mockup architectural studio data (fictional Western studio for demonstration).
+ * Mockup architectural studio data (fictional studio for demonstration).
  * Prices are illustrative starting figures; final quotes follow scope, requirements, and site conditions.
  */
 
@@ -28,11 +28,8 @@ export const company = {
 	short: 'ALDER.',
 	email: 'hello@alderstudio.example',
 	phone: '(503) 555-0148',
-	street: '418 NW 11th Ave, Suite 300',
-	district: 'Portland',
-	area: 'Pearl District, Portland, OR',
 	description:
-		'Architectural design studio in Portland, Oregon. Custom house plans, apartment interiors, and as-built drawings, stamped and coordinated for city plan check. Packages from $2,200.',
+		'Architectural design studio. Custom house plans, apartment interiors, and as-built drawings, stamped and coordinated for city plan check. Packages from $2,200.',
 };
 
 export const images = {
@@ -202,13 +199,12 @@ export const projectTypes = [
 ];
 
 /*
- * Mockup portfolio entries representing Western residential, interior, and commercial work.
+ * Mockup portfolio entries representing residential, interior, and commercial work.
  */
 export type Work = {
 	id: string;
 	title: string;
 	kind: string;
-	place: string;
 	year: string;
 	scope: string;
 	image: ImageMetadata;
@@ -219,10 +215,9 @@ export type Work = {
 
 export const works: Work[] = [
 	{
-		id: 'west-hills',
+		id: 'cedar-residence',
 		title: 'Two-storey cedar residence',
 		kind: 'Residential',
-		place: 'West Hills, Portland',
 		year: '2025',
 		scope: 'Design, 3D views, permit plans',
 		image: workResidenceDusk,
@@ -231,10 +226,9 @@ export const works: Work[] = [
 		package: 'Building permit package',
 	},
 	{
-		id: 'pearl-loft',
+		id: 'corner-loft',
 		title: 'Corner penthouse loft',
 		kind: 'Interior',
-		place: 'Pearl District, Portland',
 		year: '2025',
 		scope: 'Interior design, FF&E',
 		image: workLivingRoom,
@@ -243,10 +237,9 @@ export const works: Work[] = [
 		package: 'Condo and interior package',
 	},
 	{
-		id: 'laurelhurst-kitchen',
+		id: 'kitchen-remodel',
 		title: 'Kitchen & pantry remodel',
 		kind: 'Renovation',
-		place: 'Laurelhurst, Portland',
 		year: '2024',
 		scope: 'Layout, millwork shop drawings',
 		image: workKitchen,
@@ -255,10 +248,9 @@ export const works: Work[] = [
 		package: 'Condo and interior package',
 	},
 	{
-		id: 'bend-courtyard',
+		id: 'pool-house',
 		title: 'High-desert pool house',
 		kind: 'Residential',
-		place: 'Bend, Oregon',
 		year: '2024',
 		scope: 'Design, structural and plumbing plans',
 		image: workPoolHouse,
@@ -267,10 +259,9 @@ export const works: Work[] = [
 		package: 'Building permit package',
 	},
 	{
-		id: 'seattle-office',
+		id: 'agency-suite',
 		title: 'Creative agency suite',
 		kind: 'Commercial',
-		place: 'Ballard, Seattle',
 		year: '2026',
 		scope: 'Tenant improvement, electrical plans',
 		image: workOfficeFitout,
@@ -279,10 +270,9 @@ export const works: Work[] = [
 		package: 'Commercial tenant improvement or ADU',
 	},
 	{
-		id: 'eastside-studio',
+		id: 'timber-studio',
 		title: 'Timber loft studio',
 		kind: 'Commercial',
-		place: 'Central Eastside, Portland',
 		year: '2025',
 		scope: 'Tenant improvement, lighting plan',
 		image: workLoftOffice,
@@ -309,18 +299,18 @@ export const testimonials = [
 		quote:
 			'Our first set of drawings came back from city plan check twice. Alder’s permit set cleared review on the first pass, and our contractor framed it without weekly RFIs.',
 		name: 'Daniel K.',
-		role: 'Homeowner, Lake Oswego',
+		role: 'Homeowner',
 	},
 	{
 		quote:
 			'We had a 680 sq ft loft and a long wish list. The 3D views let us verify where the desk, built-in wardrobe, and lighting landed before a single cabinet was fabricated.',
 		name: 'Claire M.',
-		role: 'Loft owner, Portland',
+		role: 'Loft owner',
 	},
 	{
 		quote:
 			'Our brick storefront had no drawings on file from the original build. They laser-measured every bay, and we secured our occupancy permit with their as-built set.',
 		name: 'Nathan R.',
-		role: 'Retail owner, Vancouver, WA',
+		role: 'Retail owner',
 	},
 ];
